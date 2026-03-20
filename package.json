@@ -1,9 +1,9 @@
 {
   "type": "module",
   "dependencies": {
-    "@aws-sdk/client-sts": "^3.835.0",
+    "@aws-sdk/client-sts": "^3.1013.0",
     "@slflows/sdk": "^0.0.8",
-    "fast-xml-parser": "^5.2.5",
+    "fast-xml-parser": "^5.5.7",
     "typescript": "^5.8.3"
   },
   "devDependencies": {
